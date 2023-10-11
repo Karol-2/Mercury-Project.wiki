@@ -2,10 +2,11 @@ Welcome to the Mercury-Project wiki!
 
 
 Wygląd Commitów:
-- Zaczynamy z dużej litery
-- Czasownik na poczatku
-- Polish czy English?
-- Krótko i treściwie
+- commity po ang, czasownik, 
+- duża litera, 
+- bez kropki na końcu, 
+- <50 znaków,
+- present simple
 
 Przykład: 
-"Added login button"
+"Add login button"
