@@ -14,3 +14,5 @@ Wygląd Commitów:
 
 Przykład: 
 "Add login button"
+
+Tworząc nowe branche dla issue należy pamiętać, aby po zmerge'owaniu je potem usunąć 😉
