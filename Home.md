@@ -16,3 +16,5 @@ Przykład:
 "Add login button"
 
 Tworząc nowe branche dla issue należy pamiętać, aby po zmerge'owaniu je potem usunąć 😉
+
+Polecam w opisie pull requesta napisać jaki zamyka issue "Closes #23" (po # automatycznie podpowiada). Gdy pull przejdzie issue wtedy odrazu się zamknie :)
