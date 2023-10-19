@@ -1,5 +1,9 @@
 Welcome to the Mercury-Project wiki!
 
+Odpalanie wszystkiego:
+- Baza danych: `docker compose up`
+- Backend: `npm start`
+- Frontend: `npm run dev`
 
 Wygląd Commitów:
 - commity po ang, czasownik, 
